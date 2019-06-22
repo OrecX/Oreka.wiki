@@ -2,8 +2,8 @@
 
 ***
 
-The project currently supports recording voice from VoIP SIP, Cisco Skinny (aka SCCP), raw RTP and audio sound device and runs on multiple operating systems and database systems.
+This project currently supports recording voice from VoIP SIP, Cisco Skinny (aka SCCP), raw RTP and audio sound device and runs on multiple operating systems and database systems.
 
-It can record audio from most PBX and telephony systems such as BroadWorks, Metaswitch, Asterisk, FreeSwitch, OpenSIPS, Avaya, Nortel, Mitel, Siemens, Cisco Call Manager, Cosmocom, NEC, etc...
+Oreka supports premise and cloud-based telephony systems such as Freeswitch, Asterisk, OpenSIPS, Ribbon, Metaswitch, Avaya, Cisco, Mitel, Genesys, Aspect and others.
 
-It is amongst others being used in Call Centers and Contact Centers for Quality monitoring (QM) purposes.
+Example Use Cases include: recording as a service for UCaaS providers, Contact Centers Quality Monitoring, and audio capture for third party speech analytic solutions.
